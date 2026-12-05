@@ -88,7 +88,7 @@ def train_and_evaluate(config: ml_collections.ConfigDict, workdir: str):
     # Initialize the residual sampler
     res_sampler = iter(UniformSampler(dom, config.training.batch_size))
 
-    for idx in range(config.training.num_time_windows):
+    for idx in range(config.training.get("windows_to_train", config.training.num_time_windows)):
         print("Training time window {}".format(idx + 1))
         # Get the reference solution for the current time window
         u = u_ref[num_time_steps * idx : num_time_steps * (idx + 1), :]
