@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.pyc
+*.egg-info/
+build/
+.venv/
+.ipynb_checkpoints/
+
+# Editor / backup copies
+*.bak
+*.swp
+
+# Experiment outputs (results live in the benchmark repo, not in the fork)
+wandb/
+logs/
+runs/
+profiles/
+smoke_logs/
+*.log
+*.lock
